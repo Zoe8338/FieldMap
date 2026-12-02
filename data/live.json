@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastChecked": "2026-11-30T18:34Z"
+    "lastChecked": "2026-12-02T01:28Z"
   },
   "iberanime": {
     "checked": true,
@@ -22,8 +22,8 @@
     "checked": true,
     "httpStatus": 200,
     "detected": {
-      "startDate": "2026-12-01T00:00:00.000Z",
-      "endDate": "2026-12-01T00:00:00.000Z",
+      "startDate": "2026-12-03T00:00:00.000Z",
+      "endDate": "2026-12-03T00:00:00.000Z",
       "reuseLocation": {
         "venue": "Centro Cultural Mário Soares area",
         "city": "Amadora",
