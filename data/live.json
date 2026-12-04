@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastChecked": "2026-12-03T06:28Z"
+    "lastChecked": "2026-12-04T14:27Z"
   },
   "iberanime": {
     "checked": true,
@@ -22,8 +22,8 @@
     "checked": true,
     "httpStatus": 200,
     "detected": {
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "endDate": "2026-12-04T00:00:00.000Z",
+      "startDate": "2026-12-05T00:00:00.000Z",
+      "endDate": "2026-12-05T00:00:00.000Z",
       "reuseLocation": {
         "venue": "Centro Cultural Mário Soares area",
         "city": "Amadora",
@@ -33,8 +33,7 @@
     }
   },
   "maia-bd": {
-    "checked": true,
-    "httpStatus": 200
+    "checked": false
   },
   "coimbra-bd": {
     "checked": false,
