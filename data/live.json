@@ -1,13 +1,14 @@
 {
   "_meta": {
-    "lastChecked": "2026-12-17T12:31Z"
+    "lastChecked": "2026-12-18T12:06Z"
   },
   "iberanime": {
     "checked": true,
     "httpStatus": 200
   },
   "comic-con-portugal": {
-    "checked": false
+    "checked": true,
+    "httpStatus": 200
   },
   "lisboa-games-week": {
     "checked": true,
@@ -19,10 +20,21 @@
   },
   "amadora-bd": {
     "checked": true,
-    "httpStatus": 200
+    "httpStatus": 200,
+    "detected": {
+      "startDate": "2026-12-19T00:00:00.000Z",
+      "endDate": "2026-12-19T00:00:00.000Z",
+      "reuseLocation": {
+        "venue": "Centro Cultural Mário Soares area",
+        "city": "Amadora",
+        "lat": 38.75,
+        "lng": -9.2316
+      }
+    }
   },
   "maia-bd": {
-    "checked": false
+    "checked": true,
+    "httpStatus": 200
   },
   "coimbra-bd": {
     "checked": false,
