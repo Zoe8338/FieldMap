@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastChecked": "2026-12-19T11:36Z"
+    "lastChecked": "2026-12-20T11:44Z"
   },
   "iberanime": {
     "checked": true,
@@ -10,8 +10,7 @@
     "checked": false
   },
   "lisboa-games-week": {
-    "checked": true,
-    "httpStatus": 200
+    "checked": false
   },
   "leiriacon": {
     "checked": true,
